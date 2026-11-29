@@ -1,0 +1,3 @@
+repository=https://github.com/Dogelord96/cozygielinor-runelite.git
+commit=88f0f3a9023f4ef1e4c57073c3ad5a16366120cf
+warning=This plugin automatically sends your IP address, character name, plugin version and quest, diary and music progress to CozyGielinor services. It also relays your own CozyGielinor clan chat messages to Discord. These services are not controlled or verified by RuneLite developers.
