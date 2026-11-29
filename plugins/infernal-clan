@@ -1,3 +1,4 @@
 repository=https://github.com/Infernal-Website/infernal-runelite-plugin.git
-commit=63f495b282a104bed1d51c8c4a2f4616e4e53083
-warning=This plugin submits your IP address to a 3rd party server (infernal-osrs.com) not controlled or verified by the RuneLite Developers. If you turn on player lookup (off by default), it also submits the player names you look up.
+commit=c089c1eac33e3ade701a8c3ce41dc9d25912adf0
+warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by RuneLite developers.
+authors=infernal-bot
