@@ -1,3 +1,2 @@
 repository=https://github.com/itsjustkenzosrs-source/calcified-rocks-afk-timer-plugin.git
 commit=40a96c6ee99bf843781b650dcb7c0af6095306f8
-description=A customizable AFK timer for mining Calcified Rocks in Cam Torum. Tracks individual rock respawn timers and water events, with a full-screen overlay and RuneLite infoboxes. Also tracks Mining XP per hour and Blessed Bone Shards collected per hour and per session.
