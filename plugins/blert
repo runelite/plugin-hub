@@ -1,4 +1,4 @@
 repository=https://github.com/blert-io/plugin.git
-commit=62c2840f01ab439753490a25813fb1e7bcda8978
+commit=307918e840c89e97e09271c1edd04fd0f8aa81cf
 authors=frolv
 warning=This plugin submits your IP address, RSN, and data about your raids to a 3rd-party server not controlled or verified by Runelite developers.
