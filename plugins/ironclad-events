@@ -1,4 +1,4 @@
 repository=https://github.com/Ironcladrs/Ironclad-Events.git
-commit=f5e9b0aede89e7cba32c486d665e50004e3c2f30
+commit=15259a8565ea11da6fae20ac0b285e6175dfb0d3
 warning=This plugin submits your IP address, RSN, account id and the drops, prechecks, progress and other data you choose to turn on to ironcladrs.com, a 3rd-party server not controlled or verified by RuneLite developers.
 authors=cjlund9
