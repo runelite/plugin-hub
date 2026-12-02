@@ -1,0 +1,3 @@
+repository=https://github.com/odje0118/zweetnekken-rl-plugin.git
+commit=547a087ba997ec3ee3de73ce17c071dd85046e50
+warning=Sends your RuneScape name/account ID, loot/event and clan data, stats, and screenshots (which may include chat) to the Zweetnekken backend; evidence may be shared with clan Discord for review.

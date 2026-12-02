@@ -1,0 +1,3 @@
+repository=https://github.com/plbolduc/osrs-map-companion.git
+commit=3ed0a395259141c97a409ac6d21666adce17fb06
+warning=This plugin sends your IP address and selected character data, including your name, world, position and progress, to a third-party map server not controlled or verified by RuneLite developers.
