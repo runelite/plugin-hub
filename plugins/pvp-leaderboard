@@ -1,3 +1,4 @@
 repository=https://github.com/findarian/pvp-leaderboard.git
-commit=27d3f36c9993f664522e43a06c51756056f39a03
+commit=5125fdee59575fd27187901e98eec79eb96ed8d0
 warning=This submits your IP address, in-game username, and PvP fight statistics to a 3rd-party service not controlled or verified by RuneLite developers.
+disabled=true

@@ -1,3 +1,4 @@
 repository=https://github.com/tylerhammer/tsg-hub.git
-commit=b6afc124556c045c3419078aed3638a14958b0d5
+commit=48e01a2b4e1c56ca39b59ce137fe03243f4810ed
 warning=This plugin submits your IP address, RuneScape name, account hash, clan, clan rank and event progress to a 3rd-party server not controlled or verified by RuneLite developers.
+
