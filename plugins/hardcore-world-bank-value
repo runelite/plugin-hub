@@ -1,2 +1,3 @@
 repository=https://github.com/Pvff13/hardcore-world-bank-value.git
-commit=08f2915db50502eee069b31310ebbd7f31902045
+commit=06386769d0153afade5bcbc48929d1710dad2db8
+warning=This plugin submits your IP address and the item IDs in your bank to a 3rd-party server not controlled or verified by RuneLite developers.
