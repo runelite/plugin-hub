@@ -1,3 +1,3 @@
 repository=https://github.com/PhyrWall/Renatus-PVM-Plugin.git
-commit=2006f999028221ae04a39ce535dbdbfced565348
+commit=918ab437d80d72c3736329cc7069e68b8ed1e1b7
 warning=This plugin submits your IP address and Renatus API key to the Renatus clan server, a 3rd-party server not controlled or verified by RuneLite developers.
