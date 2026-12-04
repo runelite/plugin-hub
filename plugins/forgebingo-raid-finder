@@ -1,0 +1,3 @@
+repository=https://github.com/subtoodablock/forgebingo-raid-finder.git
+commit=1e2b96a72de3a9b6f826e7c48a6f38c72366039c
+warning=This plugin can send your IP address, character name, world, worn items, inventory and listed raid items in your bank to a third-party server not controlled or verified by the RuneLite developers, but only after you turn on the board in its settings.
