@@ -1,0 +1,4 @@
+repository=https://github.com/oldviciosOSRS/OldVicios.git
+commit=c6f083d5448b2539d78ff96f577565482987aa83
+warning=This plugin submits your IP address, account name, an anonymous account identifier, combat level, account type, world and boss kill counts to a 3rd party server (api.oldvicios.com.br) not controlled or verified by the RuneLite Developers.
+authors=lxcvz,m-neves
