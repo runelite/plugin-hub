@@ -1,4 +1,4 @@
 repository=https://github.com/aerrs/Collective.git
-commit=0ac700262976f878d58f7f9faf6092ec3f040424
+commit=c754242b3ae9e72a0153a2d89983ba5f27b34d6b
 authors=aerrs
 warning=This plugin submits your IP address to a 3rd-party server not controlled or verified by RuneLite developers.
