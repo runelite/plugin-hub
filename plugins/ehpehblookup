@@ -1,2 +1,3 @@
 repository=https://github.com/20pc-Nugget/devclient.git
 commit=b669c3d49e281339891c4cd64ff6662c56b2e2ca
+warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by RuneLite developers.
