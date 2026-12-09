@@ -1,0 +1,3 @@
+repository=https://github.com/subtoodablock/forgebingo-runelite.git
+commit=0246a28a49015282e7d770483bec05b33b8756b7
+warning=This plugin submits your IP address, RSN, account hash, drops, loot, collection log slots, pets, kill counts, level-ups and game screenshots (on by default, can be turned off) to ForgeBingo, a 3rd-party server not controlled or verified by the RuneLite Developers.
