@@ -1,3 +1,2 @@
 repository=https://github.com/Dextiz/npc-examine-popup.git
 commit=74670500a621d1716eae9185e75f5ae64b3cdfe5
-warning=Examining a monster or chest sends its in-game name, ID, and entity type to the Old School RuneScape Wiki. The Wiki also receives your IP address and requests for item images.
