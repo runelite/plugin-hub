@@ -1,0 +1,4 @@
+repository=https://github.com/aleccaputo/sanguine-clan-plugin.git
+commit=d96d8bd0e921f96333030667de74b072df7a7717
+authors=aleccaputo
+warning=This plugin submits your IP address and account name to a 3rd-party server not controlled or verified by the RuneLite developers.
