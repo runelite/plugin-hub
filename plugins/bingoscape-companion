@@ -1,4 +1,4 @@
 repository=https://github.com/bingoscape/bingoscape-companion.git
-commit=b9eea5ed502ca0cd8a733aab2bc59abfcb892df9
-authors=kaffeed
+commit=eb461a2dee288003e91bcba2022d2b97ef7f9082
+authors=ItsMajorSpace,kaffeed
 warning=This plugin sends player data, including usernames, screenshots, and IP address to a third-party server not controlled or verified by the RuneLite Developers, for tile verification.
