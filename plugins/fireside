@@ -1,4 +1,4 @@
 repository=https://github.com/enemyrpg/fireside-plugin.git
-commit=534e362058e6ff951b7699688d28da48978b24e4
+commit=b3f64378c9a1fb92efc53b675ee731c31c0e87fb
 authors=enemyrpg
-warning=This plugin submits your IP address, and may submit various account data, to a 3rd-party server not controlled or verified by Runelite developers.
+warning=This plugin requires a self-hosted third-party server not controlled or verified by RuneLite developers, and submits your IP address and account data to the server you set up: display name, account hash, account type, world, play sessions and AFK time, XP and levels, loot, kill counts, kill times and personal bests, raid unique drops, quests and achievement diaries, pets, bank, potion storage, inventory and equipment, deaths and death fees, combat achievements, and item icons.
