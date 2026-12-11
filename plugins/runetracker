@@ -1,3 +1,3 @@
 repository=https://github.com/darygo/runetracker-plugin.git
-commit=fec31edf4c6524318da9b49b926d0456186ccaeb
-warning=This plugin submits your IP address, your RSN, and your loot, collection log and pet drops to a 3rd-party server not controlled or verified by RuneLite developers.
+commit=d1fe5af4540c7474b087e75f21701c6d2525476f
+warning=This plugin submits your IP address, your RSN, and your loot, collection log and pet drops to a 3rd-party server (the Runetracker server and/or a Discord webhook you configure) not controlled or verified by RuneLite developers.
