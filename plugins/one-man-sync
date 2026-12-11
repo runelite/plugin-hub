@@ -1,3 +1,2 @@
 repository=https://github.com/Catleris/one-man-sync.git
-commit=284c81fa90843acf404b329eca070ade7ab6e094
-warning=This plugin submits your IP address, and may submit various account data, to a 3rd-party server not controlled or verified by Runelite developers.
+commit=f0e250319e34a54c517905bec223cebc89edec34

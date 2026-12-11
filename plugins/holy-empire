@@ -1,0 +1,3 @@
+repository=https://github.com/Erhva/holy-empire-runelite.git
+commit=85e9ca1be58b2879a908ca67c16893ddf5b6df06
+warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by RuneLite developers.
