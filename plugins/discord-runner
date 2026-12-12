@@ -1,0 +1,3 @@
+repository=https://github.com/VinnyVanGogh/discord-runner-plugin.git
+commit=f6c205f256f6febe839056a6329555e3b46d69f4
+warning=This plugin posts events from your plugins to Discord webhooks you enter. This is optional, off by default, and sends your IP address to Discord, a 3rd-party server not controlled or verified by RuneLite developers.
