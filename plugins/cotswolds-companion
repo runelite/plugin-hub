@@ -1,0 +1,4 @@
+repository=https://github.com/Cotswolds-Clan/plugin.git
+commit=1fc08e399e8dc1d31bf42fae1f10fe2fc19d326c
+authors=JamsRepos
+warning=Only while you are in the Cotswolds clan in game, this plugin submits your IP address, RSN, account ID and account type, your drops, collection log slots and contents, achievements (levels, XP milestones, quests, diaries, clues, combat achievements, Slayer tasks, kill counts, personal bests and Leagues progress), player kills including the victim's name, and trades including the other player's name and the items traded, to a 3rd-party server (cotswoldsclan.com) not controlled or verified by RuneLite developers.
