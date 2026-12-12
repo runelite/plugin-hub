@@ -1,3 +1,3 @@
 repository=https://github.com/orgonag/fbclan-plugin.git
-commit=c9efd94301d18dfc0627f493e3edcce125f51f70
+commit=9029475fe4da5cf8a71ea390414ed1e22ea30b58
 warning=This plugin submits your IP address, RSN, drop data, and Party to a 3rd-party server not controlled or verified by Runelite developers.
