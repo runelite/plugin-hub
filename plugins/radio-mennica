@@ -1,0 +1,3 @@
+repository=https://github.com/menaakkpp-sys/mennica-radio-plugin.git
+commit=c875a8c79e7b6cfc99754ad61c111336c0aa73fc
+warning=This plugin submits your IP address to a 3rd-party server not controlled or verified by RuneLite developers.
