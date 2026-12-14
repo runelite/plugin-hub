@@ -1,4 +1,4 @@
 repository=https://github.com/emacsified/lsx-runelite-plugin.git
 commit=c91cc1d0c5e039e15031cf7d80734fb152cfa686
 authors=emacsified
-warning=This plugin submits your IP address to a 3rd party website (lsx.ge) not controlled or verified by the RuneLite Developers. If you add an LSX API token, it also submits your account name and type, your coin amount and free GE slots when you ask for a flip plan, and, if you enable trade reporting, your Grand Exchange offers.
+warning=This plugin submits your IP address to a 3rd party website (lsx.ge) not controlled or verified by the RuneLite Developers. If you add an LSX API token, it also submits various account data.
