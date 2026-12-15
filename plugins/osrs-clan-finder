@@ -1,0 +1,3 @@
+repository=https://github.com/ezequielmdev/osrs-clan-finder.git
+commit=c342a8f14048b80e5dd28c59730e321e5d620392
+warning=This plugin submits your IP address, and may submit other account data, to a 3rd-party server not controlled or verified by RuneLite developers.
