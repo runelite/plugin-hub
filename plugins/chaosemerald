@@ -1,0 +1,4 @@
+repository=https://github.com/ChaosEmeraldOSRS/Plugin.git
+commit=a1809320b617737bbced696b46452ef484db5cb0
+warning=This plugin submits your IP address, RSN and game data to a 3rd-party server not controlled or verified by RuneLite developers.
+authors=jakebooy2
