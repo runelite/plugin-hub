@@ -1,3 +1,7 @@
 repository=https://github.com/thomas-curley/clan-web-companion-plugin.git
-commit=2e3cc0612f0b2e67e47abcc5a1bfbf43c15d2fb5
+commit=46853557e8b318f283fdba70d14c21670c836f19
+<<<<<<< HEAD
 warning=This plugin submits your IP address, and may submit various other account data, to a 3rd-party server not controlled or verified by RuneLite developers.
+=======
+warning=This plugin submits your IP address, and may submit various account information and screenshots, to a 3rd-party server not controlled or verified by RuneLite developers.
+>>>>>>> 7dd52a24b263110096a5b77809c58f6ac1635583
