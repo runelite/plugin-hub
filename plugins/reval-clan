@@ -1,4 +1,4 @@
 repository=https://github.com/revalOSRS/reval-cc-plugin.git
-commit=d6012dd70b9919c4ffb7b8b4c78d1d35e4ca451d
+commit=5fe74e05241050f5ca98833f428c4d473bee005f
 authors=stenjansarv
 warning=This plugin submits your IP address and comprehensive records of your account activity and progress to a 3rd-party server not controlled or verified by the Runelite developers.
