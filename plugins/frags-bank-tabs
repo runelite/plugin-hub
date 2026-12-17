@@ -1,0 +1,3 @@
+repository=https://github.com/ftenney/runeliteplugs.git
+commit=7f9ba4006af3ecca5a45e16a179b829d9b27ba76
+warning=Frag's Bank Tabs adds its own bank tag tabs. If you already have tabs, it asks whether to replace them or keep them, and it backs up any it removes so you can bring them back from its settings.

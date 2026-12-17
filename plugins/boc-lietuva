@@ -1,0 +1,4 @@
+repository=https://github.com/AndriusButas/boc-lietuva.git
+commit=08f000f9928e96f9baac527433ca30ca7f070dcd
+warning=This plugin submits your IP address to youtube.com, wiseoldman.net and raw.githubusercontent.com to check clan streams, competitions and clan info.
+authors=AndriusButas
