@@ -1,4 +1,4 @@
 repository=https://github.com/cbrewitt/flipping-copilot.git
-commit=9fb3737731dad5ba0479fbe65f0e4186272c4bed
+commit=3ec20d8ec5a0ae966ea3e977dc7fcd18c9ec2562
 authors=cbrewitt,jptrs93
 warning=This plugin submits your grand exchange offers, grand exchange transactions, and IP address to a 3rd party server not controlled or verified by the RuneLite Developers.
