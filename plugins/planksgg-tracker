@@ -1,0 +1,3 @@
+repository=https://github.com/RyanBode/group-ironmen-tracker.git
+commit=faab91bc41dee0ecc11c826778c97d6b21abda83
+warning=This plugin submits your IP address, and may submit various account data, to a 3rd-party server not controlled or verified by Runelite developers.
