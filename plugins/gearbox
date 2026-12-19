@@ -1,0 +1,3 @@
+repository=https://github.com/osrsxptable/gearbox.git
+commit=9b4758995b7287b23d4f52dcf6562e07a67cee9f
+warning=This plugin submits your IP address, and may submit various other account data, to a 3rd-party server not controlled or verified by RuneLite developers.
