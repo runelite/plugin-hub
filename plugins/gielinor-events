@@ -1,3 +1,3 @@
 repository=https://github.com/dimdros/gielinor-events.git
-commit=8036113aa3e5b7e20af97820f2b6a109b86f7700
+commit=12b547c53f42d81c0892dc7ddf00a0b22c462873
 warning=This plugin submits your IP address, RSN, account hash, drops, kill counts and screenshots to the Gielinor events and Misklikkers websites, which are not controlled or verified by the runelite developers.
