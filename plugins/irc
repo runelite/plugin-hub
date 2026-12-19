@@ -1,4 +1,4 @@
 repository=https://github.com/ryanwohara/irc-plugin.git
-commit=96b04c2d8b6a36cc51f72d703816186e12f50d29
+commit=a7bd02c604fc395674ba4f0d5d747c922b0661f0
 warning=This plugin submits your IP address and applicable IRC messages to a third-party server not controlled by the RuneLite developers.
 authors=ryanwohara
