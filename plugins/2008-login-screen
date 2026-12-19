@@ -1,0 +1,3 @@
+repository=https://github.com/brandoncouey/2008-login-screen.git
+commit=b489e30ac52016a2f55953c444467543bc052cf0
+warning=This plugin downloads its art from GitHub (github.com/brandoncouey/2008-login-screen) on first run, which shares your IP address with a 3rd party website not controlled or verified by the RuneLite Developers.
