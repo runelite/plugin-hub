@@ -1,4 +1,4 @@
 repository=https://github.com/osrs-clansocket/clansocket-plugin.git
-commit=6b358fd345069409cb6e62ea237cfffb9d62b2e5
+commit=4f1ebc76ccec3e10274c34dde04fb4b498586a52
 authors=Varietyz
 warning=This plugin submits your IP address, RSN, in-game location, and extensive account data to a 3rd-party server not controlled or verified by Runelite developers.
