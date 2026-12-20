@@ -1,3 +1,3 @@
 repository=https://github.com/claxtomr01/Optimised-Clans.git
 commit=e29f69d07e4f41fead779698db37d66c87f303d5
-warning=Optional integrations send your IP address and configured group IDs to Wise Old Man, your player name to RuneProfile, an access key to your configured clan bridge, and your player name and gameplay screenshots to configured Discord webhooks.
+warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by RuneLite developers.
