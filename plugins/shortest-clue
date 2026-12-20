@@ -1,2 +1,3 @@
-repository=https://github.com/KeiranY/clue-pathing-runelite-plugin.git
-commit=8b468eb08d300cffb0dad4e6ec8cfa809f572c2c
+repository=https://github.com/osrs-pathfinding/clue-pathing-runelite-plugin.git
+commit=3fe9a154b4a907ebc40575594418509c28ee3e59
+authors=mpickering,FIrgolitsch,KeiranY
