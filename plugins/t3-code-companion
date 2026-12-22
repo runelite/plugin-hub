@@ -1,0 +1,3 @@
+repository=https://github.com/TheHolyWaffle/t3-code-companion.git
+commit=edfe5a3798ae2cddb65d4577ef4cab4ddecd49e7
+warning=This plugin submits your IP address, the messages and answers you type in it, and your sign-in to the T3 Code server you connect it to (by default T3 Code on this computer), which is not controlled or verified by RuneLite developers.
