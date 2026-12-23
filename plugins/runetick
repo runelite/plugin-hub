@@ -1,0 +1,4 @@
+repository=https://github.com/iron-hope-shop/runetick-runelite.git
+commit=da748e550ea301beba196851a6d5950caabc407e
+authors=iron-hope-shop
+warning=This plugin submits your IP address, Grand Exchange offers, Grand Exchange trade history, cash, bank value, and item lookups to a 3rd party server not controlled or verified by the RuneLite Developers.
