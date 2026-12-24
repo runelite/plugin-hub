@@ -1,3 +1,3 @@
 repository=https://github.com/zachjustice/quality-flipping-algorithm-plugin.git
-commit=b40b668981123a4b32dd120ce92c202d84d5747d
+commit=fae0b29ce72278bfbc261126ffd23611d95a1dbc
 warning=Shares your IP and selected items with the OSRS Wiki. A configured server sees your IP. Connecting saves access and sends character and account identifiers, membership, world type, gold, slots, trades and decisions to that server, including queued uploads after game logout. Free advice has limits. Extra characters require payment.
