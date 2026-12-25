@@ -1,3 +1,3 @@
 repository=https://github.com/menaakkpp-sys/mennica-radio-plugin.git
-commit=787728ef5954fdfce014a1433d999f35d4c95655
-warning=This plugin submits your IP address to a 3rd-party server (miednica.site) not controlled or verified by RuneLite developers. Optional features may submit character names, recruitment data, clan system achievement messages, and manually shared screenshots.
+commit=3b8206fbc9a973e387da570c6a04826e971a7cd4
+warning=This plugin submits your IP address to an independent third-party server (miednica.site) not controlled or verified by RuneLite developers. Optional features submit character names, pairing/session identifiers, clan roster names and ranks (including offline members), own boss kill counts, recruitment data (including organizer world when permitted), selected clan system achievement messages and manually shared screenshots. Screenshots may contain visible chat and other screen information.
