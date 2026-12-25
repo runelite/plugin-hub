@@ -1,3 +1,2 @@
 repository=https://github.com/osrsxptable/xp-time-cost-planner.git
-commit=6c4e238701acd2c71a7f6598d074c5ae05144fed
-warning=If you enter a Discord webhook address, this plugin sends the events you switch on (loot, Grand Exchange offers, shop trades, alchemy, deaths, level-ups, play sessions, items dropped and picked up), your character name if you switch that on, and your IP address to that Discord webhook, a 3rd party not controlled or verified by the RuneLite Developers. Nothing is sent when the address is empty.
+commit=96b94a3dd9f33d773d9125065e5c5ee30c2d877d
