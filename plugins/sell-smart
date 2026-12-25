@@ -1,3 +1,2 @@
 repository=https://github.com/osrsitems/sell-smart.git
-commit=9633c788fd9530f294584ffe8011616b13243cab
-warning=If you enter a Discord webhook URL, this plugin sends the names, actions and gp values of new sell ideas from your bank and inventory, and your IP address, to that Discord webhook, a 3rd party not controlled or verified by the RuneLite Developers. Nothing is sent when the field is empty.
+commit=21f2f714c03eb03aaeed9ee6a8829b8818d48256
