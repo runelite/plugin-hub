@@ -1,3 +1,3 @@
 repository=https://github.com/jhmcubed/outside-plugin.git
-commit=de27298c3f0a832e856e742c5da1c549aa6695eb
+commit=5ee8d5725f861aad7c02826f11843059e076f57c
 warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by Runelite developers. Your Outside page shows them publicly.
