@@ -1,4 +1,4 @@
 repository=https://github.com/Runescape-Tracking/RuneAlytics-Plugin.git
-commit=cc8868da5dee15207e6ae7580ab8f7ba945d7e98
+commit=3658400ed4ace2be56cff4a2b6129ae5a9552d54
 warning=This plugin submits your IP address, in-game name, friends list, members of your clan chat, other player metrics, and optional bank contents, to Runealytics.com which is not maintained or reviewed by RuneLite.
 authors=mrtms,cshunton
