@@ -1,0 +1,4 @@
+repository=https://github.com/jbhermes/osrs-gim-sync.git
+commit=e8b4eb51e0aa9324513d8b7897260a5df7768132
+authors=jbhermes
+warning=GIM Sync sends data from your client to the server at this URL, which is run by you or your group, not by RuneLite or Jagex. It sends your OSRS name, a random client ID, your bank, inventory and equipment, your location with hitpoints and prayer, skills, quests, combat achievements, collection log, kill counts, loot, Slayer task, farming timers and kingdom. The server also sees your IP address. Only use a server you trust. The API URL is empty by default, so nothing is sent until you set it. Over plain http:// it sends only to addresses on your own network; a server on the internet must use https://.
