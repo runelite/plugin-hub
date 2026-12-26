@@ -1,0 +1,4 @@
+repository=https://github.com/6inq/flippr-runelite.git
+commit=8d6fd28915aee2f1d6ee8592aafd058285eb6d78
+authors=6inq
+warning=This plugin submits your IP address, character name, Grand Exchange offers and completed flips to flippr.exchange, a third-party website not controlled or verified by the RuneLite Developers, if you pair it with a Flippr account.
