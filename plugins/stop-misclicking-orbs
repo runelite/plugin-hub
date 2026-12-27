@@ -1,2 +1,3 @@
-repository=https://github.com/jtclowner/orb-clickthrough.git
-commit=5f290af7c7d0eda55a11d14481cf854676cd0c1c
+repository=https://github.com/jtclowner-plugins/orb-clickthrough.git
+commit=c8777e6e1be4db3652f35d6f4d58b542fc20107e
+authors=jtclowner
