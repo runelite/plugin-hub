@@ -1,0 +1,3 @@
+repository=https://github.com/brendanciccone/osrs-ai-chat.git
+commit=2d9543d3b288a5b760247cb1e5e674eafb27a468
+warning=This plugin submits your IP address, and may submit various account data, to a 3rd-party server not controlled or verified by Runelite developers.

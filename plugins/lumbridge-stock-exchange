@@ -1,0 +1,4 @@
+repository=https://github.com/emacsified/lsx-runelite-plugin.git
+commit=596efc99cc1e154aa93fd9d16010abcc0fc6a555
+authors=emacsified
+warning=This plugin submits your IP address to a 3rd party website (lsx.ge) not controlled or verified by the RuneLite Developers. If you add an LSX API token, it also submits various account data.

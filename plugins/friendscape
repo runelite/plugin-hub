@@ -1,0 +1,4 @@
+repository=https://github.com/idyet/friendscape-plugin.git
+commit=db361a3e9fa8840b2cb3415e0c15ec941cc41c9c
+warning=This plugin submits your IP address, username, account hash, account type, drops, kill counts, XP and screenshots to a 3rd-party server (friendscape) not controlled or verified by the RuneLite Developers.
+authors=idyet

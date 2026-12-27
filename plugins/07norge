@@ -1,0 +1,3 @@
+repository=https://github.com/kradoth-vegar/07norge-plugin.git
+commit=7d17a563796a622608ee812abb3d5fa3c20e2d39
+warning=This plugin submits your IP address, and may submit various account information and clan chat, to a 3rd-party server not controlled or verified by RuneLite developers.
