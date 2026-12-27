@@ -1,3 +1,3 @@
 repository=https://github.com/FancyToe/07bank.git
-commit=df29af734c43a851c2bc1c273e7c91ef8e982d90
+commit=20e11219bcfbd792d8ce8e8c8b06d0403d64261f
 warning=This plugin submits your IP address, item list (item IDs, names, and quantities of banked, worn and carried items), bank tag tabs and a random account ID to a 3rd party server (07bank.app) not controlled or verified by the RuneLite Developers.
