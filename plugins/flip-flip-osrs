@@ -1,0 +1,3 @@
+repository=https://github.com/kiryuureno/flip-flip-osrs.git
+commit=af9ddd5e660a139ec49b7beb53fd84417dc3a4de
+warning=This plugin connects to the OSRS Wiki Prices API, Weird Gloop Exchange API, and optionally user-configured AI endpoints (Gemini, OpenAI, or local Ollama), which exposes your IP address and prompts to those third-party services.
