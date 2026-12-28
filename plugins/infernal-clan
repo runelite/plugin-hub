@@ -1,0 +1,4 @@
+repository=https://github.com/Infernal-Website/infernal-runelite-plugin.git
+commit=666b190e3112b11011192fc2debe20b076c78b6b
+warning=This plugin submits your IP address, and may submit various account information, to a 3rd-party server not controlled or verified by RuneLite developers.
+authors=infernal-bot

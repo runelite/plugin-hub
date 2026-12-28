@@ -1,0 +1,4 @@
+repository=https://github.com/pvknee-clan/pvknee-plugin.git
+commit=e90b4aee24567eb262f02fd47949544a3d3b1c2c
+authors=JackieHann
+warning=This plugin submits your IP address to a 3rd-party server not controlled or verified by RuneLite developers
