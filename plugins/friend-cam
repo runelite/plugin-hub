@@ -1,0 +1,3 @@
+repository=https://github.com/Sol-Aurum/friend-cam.git
+commit=e093efc093c26bd523a8890c06fe48331b266ef7
+warning=This plugin submits your IP address, RSN, in-game location, appearance, surroundings (including other players without their names) and, if you choose, your stats, inventory and equipment to a 3rd-party server not controlled or verified by the RuneLite developers.
