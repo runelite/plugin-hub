@@ -1,3 +1,4 @@
 repository=https://github.com/MagcoreHoldings/OSRSPlan-Sync.git
-commit=08ea408e9470c19206b83874d94f14611d94e20c
+commit=97797c58d936937bc5abf3ea3b855974b865cb3c
 authors=jwadia
+warning=This plugin submits your IP address, and the account information you choose to share, to a 3rd-party server not controlled or verified by RuneLite developers.
