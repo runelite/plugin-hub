@@ -1,3 +1,2 @@
 repository=https://github.com/ca-gray/Flipping-Masterminds.git
-commit=6345d7b2e194ad169a0048ba2897e5d4275c665e
-warning=This plugin when used with a valid API Token, submits your grand exchange offers, grand exchange transactions, IP address, RSN and account hash to a 3rd party server not controlled or verified by the RuneLite Developers.
+commit=190be3bcaed29710912961338ce972901ab24a2c
