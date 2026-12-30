@@ -1,0 +1,3 @@
+repository=https://github.com/J0ffis/osrs-taskmaster-plugin.git
+commit=cbbe05c903ecbfbd10ff0124ec254daeb49b39ae
+warning=If you turn on Automatic upload, this plugin submits your IP address, character name and account progress to a 3rd-party server not controlled or verified by the RuneLite developers. Anyone with your link can see that progress. Public profiles, hiscores and bank supply counts are separate options. All are off by default.
