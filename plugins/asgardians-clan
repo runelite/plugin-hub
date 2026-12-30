@@ -1,3 +1,3 @@
 repository=https://github.com/RozzleDev/Asgardians.git
-commit=83794df86e2411901b29c4df30d874687350916f
+commit=67f42b5fa7d8cf02c8cecfe05b218d2433bb593b
 warning=This plugin submits your IP address, RSN, account hash, gameplay data (drops, pets, collection log, deaths, personal bests, kill counts and kill times, skill XP, quest speedrun times and handegg throws, with screenshots), group finder activity and, with "Share my activity" on, what you're doing in game and your world, to a server not controlled or verified by the RuneLite developers.
