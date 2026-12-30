@@ -1,4 +1,4 @@
 repository=https://github.com/Irons-Grotto/IronsGrottoClanPlugin.git
-commit=fc9f269e26f65616e3cd1010c163765fed12614f
+commit=278634afd6ff741a4f82c973eac37fdc075b8c8a
 authors=mattlm0831
 warning=This plugin submits your IP address, RSN, account hash, levels and XP, collection log, quests, diaries, combat achievements, clue counts, loot, kill counts, and pets to the Irons Grotto clan server, a 3rd-party server not controlled or verified by the RuneLite developers.
