@@ -1,0 +1,3 @@
+repository=https://github.com/Sasjoz/kermaperseet-clan.git
+commit=cc651b6c02361e744413c88c9e7b8ed616667993
+warning=This plugin submits your IP address and username to 3rd-party servers not controlled or verified by the RuneLite developers (the clan's Google Apps Script and Wise Old Man).
