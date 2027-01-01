@@ -1,0 +1,3 @@
+repository=https://github.com/grantbradley32/ironman-companion-plugin.git
+commit=8c4951a6670f71e6c99ed6a372ba0685b7eb05d8
+warning=This plugin submits your IP address to a 3rd-party server not controlled or verified by Runelite developers.
