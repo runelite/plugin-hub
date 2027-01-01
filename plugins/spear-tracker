@@ -1,0 +1,3 @@
+repository=https://github.com/Demisev1/spear-tracker.git
+commit=a34ffde6eff7d9692778c6c57e1eb7f58592043c
+warning=When you choose Send to Discord, this plugin sends player names, spear counts and trip times to your Discord webhook. Discord also receives your IP address.
