@@ -16,6 +16,15 @@ configurations {
 }
 
 dependencies {
+	thirdParty("com.plasmoverse:concentus:1.0.0") {
+		because "audio-channels"
+	}
+	thirdParty("com.googlecode.soundlibs:jorbis:0.0.17.4") {
+		because "audio-channels"
+	}
+	thirdParty("fr.delthas:javamp3:1.0.1") {
+		because "audio-channels"
+	}
 	core group: "net.runelite", name: "client", version: file("../../runelite.version").text.trim()
 	core "org.projectlombok:lombok:1.18.30"
 	core "org.jetbrains:annotations:23.0.0"
