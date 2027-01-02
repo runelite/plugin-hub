@@ -1,0 +1,3 @@
+repository=https://github.com/9Ogp/0utnumbered-Plugin.git
+commit=9f6de8d470766c475e376fa703f27d322d3fe692
+warning=This plugin submits your IP address, RSN and, if you turn them on, your drops, pets, collection log, personal bests and screenshots, to a server not controlled or verified by the RuneLite developers.
