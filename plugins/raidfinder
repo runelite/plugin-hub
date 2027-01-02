@@ -1,0 +1,3 @@
+repository=https://github.com/JMellott/RaidFinder.git
+commit=cc40ad96864905573f49bc5bb7de70a2a149d2a7
+warning=This plugin submits your IP address to a 3rd-party server not controlled or verified by Runelite developers.
