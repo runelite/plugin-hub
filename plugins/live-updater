@@ -1,0 +1,4 @@
+repository=https://github.com/JakeDawkins/runelite-live-updater.git
+commit=0b639d534f18415a53adf522444c66a919975eec
+warning=When enabled, this plugin submits your IP address, name, XP, loot and kill counts to a 3rd-party server you configure, not controlled or verified by the RuneLite developers.
+authors=JakeDawkins
