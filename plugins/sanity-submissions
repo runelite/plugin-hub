@@ -1,0 +1,3 @@
+repository=https://github.com/homer2011/sanity-submissions.git
+commit=3c669f87eb9c42e5ac8f3f12d2ccb46ff95ea4ed
+warning=This plugin submits your IP address, and may submit various account information and screenshots, to 3rd-party servers not controlled or verified by RuneLite developers.
