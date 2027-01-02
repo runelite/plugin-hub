@@ -1,0 +1,3 @@
+repository=https://github.com/3DPrintPioneers/gemstone-crab-leaderboard.git
+commit=763607e63c6270f7360c41c7ff2d6a4091af5efc
+warning=This plugin can connect to an independent server that receives your IP address. Live queries include world and site. Opt-in publishing reveals your name, world, site and scores publicly.
