@@ -1,0 +1,3 @@
+repository=https://github.com/BjarkeMTdev/gim-collection-log.git
+commit=6060f284d2fa6694559f8c8c746cf6b0326ec1b3
+warning=Connecting sends your IP address, group token and edits to https://gim-log.dev, a third-party service not controlled or verified by RuneLite developers. Optional sync sends matched item IDs, counts, revisions and a random profile key, automatically on log open if enabled. Remembering the token stores it unencrypted.
