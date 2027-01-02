@@ -1,3 +1,3 @@
 repository=https://github.com/MilicoOSRS/live-on-clan.git
-commit=b30562d43302dcb3d311e634d2e4447472be83d2
+commit=0eb2e78fa7fb7c5b3800b44958a8329482f18ea8
 warning=This plugin submits your IP address, and may submit various account data, to a 3rd-party server not controlled or verified by Runelite developers.
